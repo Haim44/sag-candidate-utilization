@@ -52,6 +52,7 @@ def main():
     parser.add_argument("--work", type=Path, default=Path("work"))
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("prepare", help="Validate inputs and materialize a local SAG workspace")
+    commands.add_parser("init", help="Initialize the local SAG SQL and Elasticsearch schemas")
     for command in ("ingest", "retrieve", "rank", "reader"):
         stage = commands.add_parser(command)
         stage.add_argument("dataset", choices=DATASETS)
@@ -71,7 +72,10 @@ def main():
         return
     if not (work / "preparation.json").is_file():
         parser.error("Run prepare first.")
-    if args.command == "ingest":
+    if args.command == "init":
+        runtime_command(work / "sag", "scripts/init_database.py")
+        runtime_command(work / "sag", "scripts/init_elasticsearch.py")
+    elif args.command == "ingest":
         runtime_command(work / "sag", "scripts/run_upload.py", "--dataset", args.dataset)
     elif args.command == "retrieve":
         if args.concurrency < 1:

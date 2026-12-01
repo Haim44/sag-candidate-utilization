@@ -34,12 +34,13 @@ cd ../..
 Edit `work/sag/.env` before starting ingestion. Set `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`, `EMBEDDING_BASE_URL`, `EMBEDDING_API_KEY`, `EMBEDDING_MODEL_NAME`, and the database settings. For the supplied Compose file keep `STORAGE_PROFILE=mysql_es` and set `ELASTIC_PASSWORD=` for its local Elasticsearch service. Use isolated local services. On PowerShell use `Copy-Item .env.example .env`.
 
 ```bash
+python -m cape_sag init
 python -m cape_sag ingest 2wikimultihopqa
 python -m cape_sag ingest musique
 python -m cape_sag ingest hotpotqa
 ```
 
-Each run produces its own `source_info.json` with a `source_config_id`. Use that exact ID for the same dataset in the next step. The upstream snapshot supplies chunking, extraction prompts, embedding, and indexing.
+Wait for MySQL and Elasticsearch to be ready before running `init`. Each ingest then produces a `source_info.json` under `work/sag/pipeline/evaluation/source/SAG/` with a `source_config_id`. Use that exact ID for the same dataset in the next step. The upstream snapshot supplies chunking, extraction prompts, embedding, and indexing.
 
 ## 3. Reconstruct the three SAG trajectories and run CAPE
 
