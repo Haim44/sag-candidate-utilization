@@ -1,0 +1,110 @@
+{
+  "smoke_gate": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "status": "pass",
+    "counts": {
+      "fresh_bge_pairs": 168263,
+      "lora_fit_passes": 267876,
+      "lora_score_passes": 889126
+    },
+    "estimate_seconds": {
+      "smoke": 43.0,
+      "bge_backfill": 3958.539330143482,
+      "lora_fit": 8264.553822699934,
+      "lora_scoring": 7711.11170165427,
+      "reader_8192_cap": 8450.845440869034,
+      "cpu_fits_reloads_and_transfer_reserve": 2700
+    },
+    "projected_hours": 8.646680637601866,
+    "threshold_hours": 6.5,
+    "estimation_basis": "Measured five-item Reader batch with no cache-hit credit, max fitting epochs, and measured BGE smoke batch rates. CPU fits, reloads and transfer use a 45-minute planning allowance.",
+    "original_status": "pause",
+    "effective_timing_policy": "author-approved extended runtime",
+    "authority_record_sha256": "7635f0dede966bad88019eef2745046bf9380b661b5b95cc06998b0ec983adbb",
+    "unmodified_recheck_sha256": "d68e0e23037c1530a9f8f93d1aeb1c7b7a17459a4f594ad27322f43bcdf5c5f4",
+    "functional_smoke_passed": true
+  },
+  "elapsed_gpu_seconds": 12653.0,
+  "time_extension": {
+    "manuscript": "Access-2026-50095",
+    "authorized_at_asia_shanghai": "2026-12-01T02:26:51.143859+08:00",
+    "authorization": "The author approved extending the runtime until this experiment completes.",
+    "device_profile": "RTX 3090 on the already rented AutoDL instance",
+    "original_budget_hours": 6.5,
+    "effective_runtime_limit_hours": null,
+    "original_smoke_gate_sha256": "1765ee2c65e4ca2965eca19201ec1bb26ecfb37840f84de2c456684e39f8e56a",
+    "scope": "Time budget only. The two functional smoke cases, 300-second limit, six arms and all frozen experiment settings apply."
+  },
+  "initial_smoke_gate": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "status": "pause",
+    "counts": {
+      "fresh_bge_pairs": 168263,
+      "lora_fit_passes": 267876,
+      "lora_score_passes": 889126
+    },
+    "estimate_seconds": {
+      "smoke": 44.0,
+      "bge_backfill": 3981.2483872342855,
+      "lora_fit": 8700.387339323759,
+      "lora_scoring": 7721.351530140266,
+      "reader_8192_cap": 8422.064616711437,
+      "cpu_fits_reloads_and_transfer_reserve": 2700
+    },
+    "projected_hours": 8.769181075947152,
+    "threshold_hours": 6.5,
+    "estimation_basis": "Measured five-item Reader batch with no cache-hit credit, max fitting epochs, and measured BGE smoke batch rates. CPU fits, reloads and transfer use a 45-minute planning allowance."
+  },
+  "recheck_without_extension": {
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "status": "pause",
+    "counts": {
+      "fresh_bge_pairs": 168263,
+      "lora_fit_passes": 267876,
+      "lora_score_passes": 889126
+    },
+    "estimate_seconds": {
+      "smoke": 43.0,
+      "bge_backfill": 3958.539330143482,
+      "lora_fit": 8264.553822699934,
+      "lora_scoring": 7711.11170165427,
+      "reader_8192_cap": 8450.845440869034,
+      "cpu_fits_reloads_and_transfer_reserve": 2700
+    },
+    "projected_hours": 8.646680637601866,
+    "threshold_hours": 6.5,
+    "estimation_basis": "Measured five-item Reader batch with no cache-hit credit, max fitting epochs, and measured BGE smoke batch rates. CPU fits, reloads and transfer use a 45-minute planning allowance."
+  },
+  "environment_versions": {
+    "lora": [
+      "lightgbm==4.6.0",
+      "peft==0.17.1",
+      "torch==2.8.0+cu128",
+      "transformers==4.55.4"
+    ],
+    "vllm": [
+      "torch==2.8.0+cu128",
+      "transformers==4.55.4",
+      "vllm==0.10.2"
+    ]
+  },
+  "fusion_interface_recovery": {
+    "repair": "Fusion explicitly accepts CAPE 13 plus one OOF FT-BGE feature. Score gates, HGB, grids and input files retain their frozen settings.",
+    "original_source_sha256": {
+      "code/sag2_cape_v5.py": "68e7440884457b53cac886ecec4201b8191e0ef0ee91ca42053d205b94ada16d",
+      "code/stage3_rank.py": "d15e2b3c3ba9b0ef0e53c02e4a5533f3fc3d6e74effa8663d03ba579996552a6"
+    },
+    "repaired_source_sha256": {
+      "fusion_sag2_cape.py": "8e6711d71e765bb7aee9a5a39f88553ebce8d31d11688714abc80cb1562da456",
+      "stage3_fusion_rank.py": "836e1b2ba6e59df0d5f9d056564ec66d3da0dd8ed43b8e214eecb05773a94dc0"
+    },
+    "original_console_sha256": "89d213b80391ee71da7dbbdff42e5748c94c08d2d4714e5455eda067d856aa58",
+    "first_run_started_at": "2026-12-01T02:28:15+08:00",
+    "first_run_stopped_at": "2026-12-01T05:34:01.629535+08:00",
+    "first_run_elapsed_seconds": 11147,
+    "repair_prepared_at": "2026-12-01T09:05:42.357843+08:00",
+    "reused_main_runs": 9,
+    "reused_oof_runs": 9,
+    "reused_lambdamart_datasets": 3
+  }
+}

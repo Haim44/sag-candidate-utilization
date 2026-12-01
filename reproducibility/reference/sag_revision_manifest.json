@@ -1,0 +1,41 @@
+{
+  "repo": "https://github.com/Zleap-AI/SAG-Benchmark.git",
+  "commit": "8bd4e7ea9833034ba9c7f3a6815a9ba715d743f6",
+  "official_tracked_status": [],
+  "patches": {
+    "scripts/freeze_sag2_cta_ebcssr_v2_local_sag2_full2000.py": "eabab7832fb9de7ec2b5c0729af50f63eaf29eb46d729951ea080096e15c27cd",
+    "scripts/prepare_hotpotqa_cape_cta_ebc_20260907.py": "92ce0e227d61d7efa086fdc74a1b4332c8793a07af1dd92363b28675e271ae73",
+    "scripts/snapshot_hotpotqa_supplement.py": "0ba247dc11493c64d9ff501f021eb4a7559627d3e4ac90b32b624cfe445a0035",
+    "scripts/sag2_cape_v5.py": "68e7440884457b53cac886ecec4201b8191e0ef0ee91ca42053d205b94ada16d",
+    "scripts/run_cape_fullrank_h0_three_datasets.py": "7bb2d24ecd7b3914160362962fdf658a73ef4b307ca21a247188849964bda9de",
+    "scripts/run_sag2_rrf_majority_three_datasets.py": "66417a0c0cd2b7a5af01b73d3437eb9f25255d584f9575ee864f286fd3c1100c",
+    "scripts/run_sag2_cape_cta_ebc_joint_e2e_v1.py": "9da5bbc1d9268a6288bda8589fca6995519c9919e8c2bdc4c3d946356bafe7dc",
+    "scripts/local_bge_server.py": "852e8141185a580aea8104c5a77cd16fd2b6a864c8c743dd51fc37764b20e0d4",
+    "pipeline/core/ai/llm.py": "265dec914cd0cc5701c63997dd728a2bf9ef69be8e32f42842d7239e77f3fff3",
+    "pipeline/evaluation/metrics/__init__.py": "3d5c91b5ba1c33f24dc44fce8160b5c2452b1e6749c1c0d9befdf338ff957b4a",
+    "pipeline/evaluation/utils/load_utils.py": "41dd20d369dbdbc8274d1463ff093cc3436dbff00e7167b7ffb0b22cedaf6ae1",
+    "pipeline/modules/extract/extractor.py": "9a7013e527e4751f6e75735518125912080e3816c58df434c2ea31865d957d65"
+  },
+  "local_composition": {
+    "repo": "https://github.com/Haim44/SAG-neo.git",
+    "commit": "641fcd9fce8038a319fc387f6607c3fea9ebcf64",
+    "changed_tracked_pipeline_or_prompts": [
+      "pipeline/core/ai/llm.py",
+      "pipeline/evaluation/metrics/__init__.py",
+      "pipeline/evaluation/utils/load_utils.py",
+      "pipeline/modules/extract/extractor.py"
+    ],
+    "exact_historical_full_worktree_commit": null
+  },
+  "provenance": {
+    "2Wiki/MuSiQue": "Frozen records stamp the official commit and local wrappers.",
+    "HotpotQA": "Separate local source/index, grouped split and wrappers. No historical full-worktree commit attested."
+  },
+  "split_seeds": {
+    "2wikimultihopqa": "sag2-cta-ebc-v5-full2000-split-v1-20260905",
+    "musique": "sag2-cta-ebc-v5-full2000-split-v1-20260905",
+    "hotpotqa": "hotpotqa-cape-cta-ebc-grouped-v1-20260907"
+  },
+  "release_policy": "Publish pinned upstream pointer, reviewed local wrappers/adapters and diffs with hashes, prompts and configs with credential placeholders. Exclude .env, access tokens, provider request headers, database dumps and unrestricted raw logs. Publish or document reconstruction rights for records and caches in Stage 4.",
+  "frozen_h0_manifest": "4b4681a0a761923f8e734ebdc9f5e2cc71518623e047944f9b118a04f1627d3d"
+}

@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    20260905,
+    20260906,
+    20260907
+  ],
+  "main": {
+    "rank": 8,
+    "dropout": 0.05,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "batch_size": 8,
+    "patience": 1,
+    "epochs": 2
+  },
+  "oof": {
+    "rank": 8,
+    "dropout": 0.05,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "batch_size": 8,
+    "patience": 1,
+    "epochs": 1
+  },
+  "basis": "Rank 8 is within the permitted 8/16 range. Epoch caps match the Stage 2 duration-sizing scenario. Single fixed configuration per run preserves the 9 main and 9 OOF fits."
+}

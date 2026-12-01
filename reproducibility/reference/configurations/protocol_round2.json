@@ -1,0 +1,51 @@
+{
+  "scope": "Second exploratory supplement authorized after the Stage 2 and first supplemental test results were available. Lock both intended models, candidate settings and the six R@5 contrasts for this round before viewing their test results. Retain all earlier models and report both new rankers.",
+  "frozen_inputs": "Stage 2 clean train/val/test membership, same frozen candidate pool, all 13 CAPE features, supporting-document labels, top-10 output.",
+  "training_seed": 20260905,
+  "effective_train_questions": {
+    "2wikimultihopqa": 600,
+    "musique": 598,
+    "hotpotqa": 599
+  },
+  "validation_size": 200,
+  "test_size": 200,
+  "rank_svm_13": {
+    "objective": "L2 linear margin ranking, fit squared hinge to within-question standardized feature differences, adding a reversed copy of each pair for the negative class. Disable intercept. Score via the 13-dimensional linear projection.",
+    "C_grid": {
+      "start_log10": -5,
+      "end_log10": 2,
+      "count": 20
+    },
+    "max_iterations": 5000,
+    "tolerance": 1e-7,
+    "preprocessing": "Fit StandardScaler on training candidate features only."
+  },
+  "random_forest_13": {
+    "objective": "Pointwise decision-tree bagging on supporting-document labels. Rank by predicted class-1 frequency averaged across the trees.",
+    "n_estimators": 100,
+    "max_features": "sqrt",
+    "bootstrap": true,
+    "max_depth": [
+      4,
+      6,
+      8,
+      12,
+      null
+    ],
+    "min_samples_leaf": [
+      2,
+      8,
+      20,
+      40
+    ],
+    "trials": 20
+  },
+  "validation_selection": [
+    "Maximum R@5",
+    "Maximum Complete@5",
+    "Maximum R@10",
+    "First combination in the locked grid if still tied"
+  ],
+  "primary_comparison": "R@5 new minus frozen Stage 2 CAPE. Separate six-contrast Holm family for the second supplement, 10,000 clustered paired bootstrap resamples and paired two-sided cluster sign flips. Other metrics descriptive.",
+  "reporting": "All old and added arms, R@1/2/5/10 and Complete@5/10. No Reader evaluation."
+}

@@ -1,0 +1,811 @@
+{
+  "repo_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "commit_sha": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "tokenizer_sha256": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+  "vllm_version": "0.10.2",
+  "torch_version": "2.8.0+cu128",
+  "cuda_version": "12.8",
+  "settings": {
+    "system": "You are an advanced reading comprehension assistant. Read the provided Wikipedia passages and answer the question at the end. Think briefly, then output your final answer on a new line prefixed with \"Answer: \".",
+    "protocol": "sag-paper-e2e-qa-v1",
+    "tokenizer_sha256": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+    "max_model_len": 8192,
+    "max_tokens": 128,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 20260905,
+    "system_message_placement": "prefix in Mistral user turn"
+  },
+  "dtype": "bfloat16",
+  "gpu_memory_utilization": 0.9,
+  "enforce_eager": true,
+  "load_seconds": 20.90670845657587,
+  "sag_count": 2997,
+  "skipped": [
+    {
+      "dataset": "musique",
+      "question_id": "musique:15",
+      "split": "train",
+      "reason": "excluded_leakage_clean_split"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:67",
+      "split": "train",
+      "reason": "excluded_leakage_clean_split"
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7558425542992db9473647",
+      "split": "train",
+      "reason": "skipped_upstream_empty_context"
+    }
+  ],
+  "test_rows_by_arm": {
+    "sag": 600,
+    "cape": 600,
+    "frozen_bge": 600,
+    "lambdamart": 600,
+    "lora_20260905": 600,
+    "lora_20260906": 600,
+    "lora_20260907": 600,
+    "fusion": 600
+  },
+  "distinct_finish_reasons": {
+    "stop": 5230,
+    "length": 514
+  },
+  "distinct_empty_parsed_answers": 3,
+  "requested_rows": 7197,
+  "distinct_ordered_top5_generations": 5744,
+  "reused_rows": 1453,
+  "consistency_n": 100,
+  "exact_text_consistency": 0.8,
+  "cache_by_arm": {
+    "sag": {
+      "requested": 2997,
+      "reused": 0,
+      "hit_rate": 0.0
+    },
+    "cape": {
+      "requested": 600,
+      "reused": 294,
+      "hit_rate": 0.49
+    },
+    "fusion": {
+      "requested": 600,
+      "reused": 342,
+      "hit_rate": 0.57
+    },
+    "lambdamart": {
+      "requested": 600,
+      "reused": 127,
+      "hit_rate": 0.21166666666666667
+    },
+    "lora_20260905": {
+      "requested": 600,
+      "reused": 73,
+      "hit_rate": 0.12166666666666667
+    },
+    "lora_20260907": {
+      "requested": 600,
+      "reused": 323,
+      "hit_rate": 0.5383333333333333
+    },
+    "frozen_bge": {
+      "requested": 600,
+      "reused": 1,
+      "hit_rate": 0.0016666666666666668
+    },
+    "lora_20260906": {
+      "requested": 600,
+      "reused": 293,
+      "hit_rate": 0.48833333333333334
+    }
+  },
+  "elapsed_seconds": 1434.0358463004231,
+  "em_consistency_status": "complete",
+  "em_consistency": 0.99,
+  "per_question_consistency": [
+    {
+      "dataset": "musique",
+      "question_id": "musique:310",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:791",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae5429355429908b63265c5",
+      "text_equal": false,
+      "original_em": 1.0,
+      "repeat_em": 1.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ab9374b554299131ca422c6",
+      "text_equal": true,
+      "original_em": 1.0,
+      "repeat_em": 1.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:55",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae376a35542990afbd1e163",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:943",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:367",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:970",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:384",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:455",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:695",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:897",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a87560d5542994775f607d9",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:698",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:700",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:41",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:420",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:321",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:65",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:817",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:139",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:254",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a80d6be55429938b6142206",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:186",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:342",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:837",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae680cc5542996d980e7ba5",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:646",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:104",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ac1767a5542994d76dcce48",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5abaf0e055429966062416a3",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:733",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae1384355429920d5234329",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:449",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:204",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a907bf05542995651fb5164",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:571",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:522",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:858",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5abce1fa5542993a06baf993",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:386",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ab281ec554299449642c8d1",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:178",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:825",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:796",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a77cb335542997042120b3a",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:76",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:655",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7fb7985542994857a767d2",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae515bb55429913cc204584",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:115",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:443",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:426",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:383",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a729fa15542994cef4bc397",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:156",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7b8f66554299294a54a9f7",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ab864945542990e739ec8e1",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:89",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae385df5542992f92d82305",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:175",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7e3b585542995ed0d166df",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a83411655429966c78a6b5d",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae3d2715542990afbd1e1e9",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a85fb085542994775f606de",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:470",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:969",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:609",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:311",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:31",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:495",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:806",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ac299b155429967731025ad",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ab2b7c1554299166977406a",
+      "text_equal": true,
+      "original_em": 1.0,
+      "repeat_em": 1.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:179",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7ec90055429934daa2fc66",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:632",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 1.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:90",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7d3470554299452d57bb56",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:384",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:590",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:379",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:438",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ae30aa05542992decbdcdd7",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:268",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:707",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5adf68ac5542993344016c79",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a88fa145542997e5c09a6e1",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5ab3d2b7554299233954ffb8",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:114",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:940",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a82fe5055429966c78a6ad3",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7af8fa55429927d897bf25",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a85eed75542996432c5713b",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:565",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a7b5af7554299042af8f752",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:625",
+      "text_equal": false,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:127",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a8aa5835542996c9b8d5f4e",
+      "text_equal": true,
+      "original_em": 0.0,
+      "repeat_em": 0.0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿dataset,arm,requested,hits,uncached
+2wikimultihopqa,rank_svm_13_bge,200,78,122
+2wikimultihopqa,ranknet_13_bge,200,79,121
+2wikimultihopqa,random_forest_13_bge,200,92,108
+musique,rank_svm_13_bge,200,45,155
+musique,ranknet_13_bge,200,55,145
+musique,random_forest_13_bge,200,95,105
+hotpotqa,rank_svm_13_bge,200,57,143
+hotpotqa,ranknet_13_bge,200,70,130
+hotpotqa,random_forest_13_bge,200,86,114

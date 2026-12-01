@@ -1,0 +1,2857 @@
+{
+  "cape": {
+    "selected": {
+      "config": {
+        "protect_top_n": 0,
+        "minimum_promotion_probability": 0.25,
+        "minimum_promotion_margin": -1.0
+      },
+      "validation": {
+        "questions": 200,
+        "metrics_pct": {
+          "original_r1": 47.0,
+          "original_r2": 89.0,
+          "original_r5": 96.75,
+          "original_r10": 97.25,
+          "original_c5": 94.0,
+          "original_c10": 95.0,
+          "cape_r1": 47.25,
+          "cape_r2": 90.75,
+          "cape_r5": 97.25,
+          "cape_r10": 97.75,
+          "cape_c5": 95.0,
+          "cape_c10": 96.0
+        },
+        "delta_pp": {
+          "r1": 0.25,
+          "r2": 1.75,
+          "r5": 0.5,
+          "r10": 0.5,
+          "c5": 1.0,
+          "c10": 1.0
+        },
+        "wlt": {
+          "r5": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 198
+          },
+          "r10": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 198
+          },
+          "c5": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 198
+          },
+          "c10": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 198
+          }
+        },
+        "actions": 65
+      },
+      "rank": [
+        1.0,
+        0.5,
+        1.0,
+        2.0,
+        2.0,
+        -0.0,
+        -65.0
+      ]
+    },
+    "validation_grid": [
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          1.0,
+          0.0,
+          0.5,
+          0.0,
+          2.0,
+          -2.0,
+          -200.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 96.75,
+            "cape_r10": 97.75,
+            "cape_c5": 94.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.0,
+            "r10": 0.5,
+            "c5": 0.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 196
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 196
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 200
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          1.0,
+          0.0,
+          0.5,
+          0.0,
+          2.0,
+          -2.0,
+          -200.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 96.75,
+            "cape_r10": 97.75,
+            "cape_c5": 94.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.0,
+            "r10": 0.5,
+            "c5": 0.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 196
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 2,
+              "ties": 196
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 200
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.75,
+          1.0,
+          2.0,
+          -1.0,
+          -117.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.75,
+            "cape_c5": 94.5,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.5,
+            "c5": 0.5,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 1,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 1,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 117
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -92.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 92
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -76.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 76
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -65.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 65
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -65.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 65
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -65.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 65
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -65.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 65
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          2.0,
+          -0.0,
+          -65.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.25,
+            "cape_r10": 97.75,
+            "cape_c5": 95.0,
+            "cape_c10": 96.0
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.5,
+            "r10": 0.5,
+            "c5": 1.0,
+            "c10": 1.0
+          },
+          "wlt": {
+            "r5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "r10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c5": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            },
+            "c10": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 198
+            }
+          },
+          "actions": 65
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -44.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 44
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -44.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 44
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -44.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 44
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -44.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 44
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -44.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 44
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -36.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 36
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -36.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 36
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -36.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 36
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -36.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 36
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          1.0,
+          0.25,
+          0.5,
+          1.0,
+          1.0,
+          -0.0,
+          -36.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 47.25,
+            "cape_r2": 90.75,
+            "cape_r5": 97.0,
+            "cape_r10": 97.5,
+            "cape_c5": 94.5,
+            "cape_c10": 95.5
+          },
+          "delta_pp": {
+            "r1": 0.25,
+            "r2": 1.75,
+            "r5": 0.25,
+            "r10": 0.25,
+            "c5": 0.5,
+            "c10": 0.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "r10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            },
+            "c10": {
+              "wins": 1,
+              "losses": 0,
+              "ties": 199
+            }
+          },
+          "actions": 36
+        }
+      }
+    ],
+    "fit_count": 1,
+    "early_stopping": "auto",
+    "trained_candidate_groups": 599
+  },
+  "cape_without_trajectory": {
+    "selected": {
+      "config": {
+        "protect_top_n": 0,
+        "minimum_promotion_probability": 0.75,
+        "minimum_promotion_margin": -1.0
+      },
+      "validation": {
+        "questions": 200,
+        "metrics_pct": {
+          "original_r1": 47.0,
+          "original_r2": 89.0,
+          "original_r5": 96.75,
+          "original_r10": 97.25,
+          "original_c5": 94.0,
+          "original_c10": 95.0,
+          "cape_r1": 36.0,
+          "cape_r2": 64.25,
+          "cape_r5": 96.5,
+          "cape_r10": 98.0,
+          "cape_c5": 93.5,
+          "cape_c10": 96.5
+        },
+        "delta_pp": {
+          "r1": -11.0,
+          "r2": -24.75,
+          "r5": -0.25,
+          "r10": 0.75,
+          "c5": -0.5,
+          "c10": 1.5
+        },
+        "wlt": {
+          "r5": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 197
+          },
+          "r10": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 197
+          },
+          "c5": {
+            "wins": 1,
+            "losses": 2,
+            "ties": 197
+          },
+          "c10": {
+            "wins": 3,
+            "losses": 0,
+            "ties": 197
+          }
+        },
+        "actions": 180
+      },
+      "rank": [
+        0.0,
+        -0.25,
+        0.5,
+        -1.0,
+        3.0,
+        -2.0,
+        -180.0
+      ]
+    },
+    "validation_grid": [
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -200.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 200
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -200.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 200
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -193.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 193
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -189.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 189
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.0,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.25,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -187.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 187
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -186.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 186
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -186.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 186
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -186.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 186
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -186.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 186
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.5,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -186.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 186
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": -1.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -180.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 180
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.0
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -180.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 180
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.05
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -180.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 180
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.1
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -180.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 180
+        }
+      },
+      {
+        "config": {
+          "protect_top_n": 0,
+          "minimum_promotion_probability": 0.75,
+          "minimum_promotion_margin": 0.2
+        },
+        "rank": [
+          0.0,
+          -0.25,
+          0.5,
+          -1.0,
+          3.0,
+          -2.0,
+          -180.0
+        ],
+        "validation": {
+          "questions": 200,
+          "metrics_pct": {
+            "original_r1": 47.0,
+            "original_r2": 89.0,
+            "original_r5": 96.75,
+            "original_r10": 97.25,
+            "original_c5": 94.0,
+            "original_c10": 95.0,
+            "cape_r1": 36.0,
+            "cape_r2": 64.25,
+            "cape_r5": 96.5,
+            "cape_r10": 98.0,
+            "cape_c5": 93.5,
+            "cape_c10": 96.5
+          },
+          "delta_pp": {
+            "r1": -11.0,
+            "r2": -24.75,
+            "r5": -0.25,
+            "r10": 0.75,
+            "c5": -0.5,
+            "c10": 1.5
+          },
+          "wlt": {
+            "r5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "r10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            },
+            "c5": {
+              "wins": 1,
+              "losses": 2,
+              "ties": 197
+            },
+            "c10": {
+              "wins": 3,
+              "losses": 0,
+              "ties": 197
+            }
+          },
+          "actions": 180
+        }
+      }
+    ],
+    "fit_count": 1,
+    "early_stopping": "auto",
+    "trained_candidate_groups": 599
+  },
+  "lambdamart_13": {
+    "selected": {
+      "num_leaves": 7,
+      "min_child_samples": 20,
+      "r5": 0.9725,
+      "c5": 0.95,
+      "r10": 0.9775
+    },
+    "validation_grid": [
+      {
+        "num_leaves": 7,
+        "min_child_samples": 10,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 7,
+        "min_child_samples": 20,
+        "r5": 0.9725,
+        "c5": 0.95,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 7,
+        "min_child_samples": 40,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 7,
+        "min_child_samples": 80,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 15,
+        "min_child_samples": 10,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 15,
+        "min_child_samples": 20,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 15,
+        "min_child_samples": 40,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 15,
+        "min_child_samples": 80,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 10,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 40,
+        "r5": 0.9725,
+        "c5": 0.95,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 80,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 47,
+        "min_child_samples": 10,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 47,
+        "min_child_samples": 20,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 47,
+        "min_child_samples": 40,
+        "r5": 0.9725,
+        "c5": 0.95,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 47,
+        "min_child_samples": 80,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 10,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 40,
+        "r5": 0.97,
+        "c5": 0.945,
+        "r10": 0.9775
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 80,
+        "r5": 0.9675,
+        "c5": 0.94,
+        "r10": 0.9775
+      }
+    ],
+    "fit_count": 20,
+    "early_stopping": false
+  }
+}

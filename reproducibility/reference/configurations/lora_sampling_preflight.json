@@ -1,0 +1,79 @@
+{
+  "status": "candidate_sampler_only",
+  "seed": 20260905,
+  "provider_calls": 0,
+  "model_inference_calls": 0,
+  "scope": "Clean Train membership only. Fixed sampling seed from the historical split date.",
+  "datasets": {
+    "2wikimultihopqa": {
+      "question_membership": 600,
+      "runtime_candidates_available": 600,
+      "zero_positive_questions": 0,
+      "questions_with_pairs": 600,
+      "positive_pairs": 1336,
+      "hard_negative_pairs": 1336,
+      "random_negative_pairs": 9352,
+      "hard_shortfall_questions": 0,
+      "random_shortfall_questions": 0
+    },
+    "musique": {
+      "question_membership": 598,
+      "runtime_candidates_available": 598,
+      "zero_positive_questions": 3,
+      "questions_with_pairs": 595,
+      "positive_pairs": 1349,
+      "hard_negative_pairs": 1349,
+      "random_negative_pairs": 9443,
+      "hard_shortfall_questions": 0,
+      "random_shortfall_questions": 0
+    },
+    "hotpotqa": {
+      "question_membership": 600,
+      "runtime_candidates_available": 599,
+      "zero_positive_questions": 1,
+      "questions_with_pairs": 598,
+      "positive_pairs": 1177,
+      "hard_negative_pairs": 1177,
+      "random_negative_pairs": 8239,
+      "hard_shortfall_questions": 0,
+      "random_shortfall_questions": 0
+    }
+  },
+  "five_sample_replay": [
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:429",
+      "positive_n": 2,
+      "hard_n": 2,
+      "random_n": 14
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "question_id": "2wikimultihopqa:456",
+      "positive_n": 2,
+      "hard_n": 2,
+      "random_n": 14
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:991",
+      "positive_n": 2,
+      "hard_n": 2,
+      "random_n": 14
+    },
+    {
+      "dataset": "musique",
+      "question_id": "musique:804",
+      "positive_n": 3,
+      "hard_n": 3,
+      "random_n": 21
+    },
+    {
+      "dataset": "hotpotqa",
+      "question_id": "5a8b5c8155429949d91db56d",
+      "positive_n": 2,
+      "hard_n": 2,
+      "random_n": 14
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "results": {
+    "2wikimultihopqa": {
+      "sag": {
+        "n": 200,
+        "em": 0.035,
+        "f1": 0.2009301659346535,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "cape": {
+        "n": 200,
+        "em": 0.05,
+        "f1": 0.2234954582122492,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "majority": {
+        "n": 200,
+        "em": 0.655,
+        "f1": 0.7312594807153631,
+        "actions": 189,
+        "coverage": 0.945,
+        "overall_harm": 0.075,
+        "within_action_harm": 0.07936507936507936,
+        "wins": 151,
+        "losses": 15,
+        "ties": 34
+      },
+      "cta": {
+        "n": 200,
+        "em": 0.555,
+        "f1": 0.6331739937971558,
+        "actions": 128,
+        "coverage": 0.64,
+        "overall_harm": 0.015,
+        "within_action_harm": 0.0234375,
+        "wins": 120,
+        "losses": 3,
+        "ties": 77
+      },
+      "ebc": {
+        "n": 200,
+        "em": 0.485,
+        "f1": 0.5765411454422026,
+        "actions": 111,
+        "coverage": 0.555,
+        "overall_harm": 0.01,
+        "within_action_harm": 0.018018018018018018,
+        "wins": 108,
+        "losses": 2,
+        "ties": 90
+      },
+      "joint": {
+        "n": 200,
+        "em": 0.57,
+        "f1": 0.648776400531561,
+        "actions": 135,
+        "coverage": 0.675,
+        "overall_harm": 0.015,
+        "within_action_harm": 0.022222222222222223,
+        "wins": 127,
+        "losses": 3,
+        "ties": 70
+      },
+      "cape_joint": {
+        "n": 200,
+        "em": 0.58,
+        "f1": 0.6623970230359313,
+        "actions": 134,
+        "coverage": 0.67,
+        "overall_harm": 0.02,
+        "within_action_harm": 0.029850746268656716,
+        "wins": 126,
+        "losses": 4,
+        "ties": 70
+      }
+    },
+    "musique": {
+      "sag": {
+        "n": 200,
+        "em": 0.025,
+        "f1": 0.11352748913789898,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "cape": {
+        "n": 200,
+        "em": 0.025,
+        "f1": 0.11301362299404195,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "majority": {
+        "n": 200,
+        "em": 0.465,
+        "f1": 0.5731928558263891,
+        "actions": 178,
+        "coverage": 0.89,
+        "overall_harm": 0.095,
+        "within_action_harm": 0.10674157303370786,
+        "wins": 129,
+        "losses": 19,
+        "ties": 52
+      },
+      "cta": {
+        "n": 200,
+        "em": 0.435,
+        "f1": 0.509671935241263,
+        "actions": 124,
+        "coverage": 0.62,
+        "overall_harm": 0.05,
+        "within_action_harm": 0.08064516129032258,
+        "wins": 105,
+        "losses": 10,
+        "ties": 85
+      },
+      "ebc": {
+        "n": 200,
+        "em": 0.425,
+        "f1": 0.5077760762595337,
+        "actions": 117,
+        "coverage": 0.585,
+        "overall_harm": 0.055,
+        "within_action_harm": 0.09401709401709402,
+        "wins": 101,
+        "losses": 11,
+        "ties": 88
+      },
+      "joint": {
+        "n": 200,
+        "em": 0.47,
+        "f1": 0.5493329081406166,
+        "actions": 136,
+        "coverage": 0.68,
+        "overall_harm": 0.065,
+        "within_action_harm": 0.09558823529411764,
+        "wins": 113,
+        "losses": 13,
+        "ties": 74
+      },
+      "cape_joint": {
+        "n": 200,
+        "em": 0.47,
+        "f1": 0.5530539352206337,
+        "actions": 138,
+        "coverage": 0.69,
+        "overall_harm": 0.045,
+        "within_action_harm": 0.06521739130434782,
+        "wins": 114,
+        "losses": 9,
+        "ties": 77
+      }
+    },
+    "hotpotqa": {
+      "sag": {
+        "n": 200,
+        "em": 0.035,
+        "f1": 0.19326649143208763,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "cape": {
+        "n": 200,
+        "em": 0.04,
+        "f1": 0.20408739737509804,
+        "actions": 0,
+        "coverage": 0.0,
+        "overall_harm": 0.0,
+        "within_action_harm": null,
+        "wins": 0,
+        "losses": 0,
+        "ties": 200
+      },
+      "majority": {
+        "n": 200,
+        "em": 0.68,
+        "f1": 0.805708501664384,
+        "actions": 191,
+        "coverage": 0.955,
+        "overall_harm": 0.08,
+        "within_action_harm": 0.08376963350785341,
+        "wins": 166,
+        "losses": 16,
+        "ties": 18
+      },
+      "cta": {
+        "n": 200,
+        "em": 0.59,
+        "f1": 0.709845230830485,
+        "actions": 151,
+        "coverage": 0.755,
+        "overall_harm": 0.045,
+        "within_action_harm": 0.059602649006622516,
+        "wins": 138,
+        "losses": 9,
+        "ties": 53
+      },
+      "ebc": {
+        "n": 200,
+        "em": 0.545,
+        "f1": 0.6720333209310432,
+        "actions": 139,
+        "coverage": 0.695,
+        "overall_harm": 0.035,
+        "within_action_harm": 0.050359712230215826,
+        "wins": 130,
+        "losses": 7,
+        "ties": 63
+      },
+      "joint": {
+        "n": 200,
+        "em": 0.605,
+        "f1": 0.7277783745004708,
+        "actions": 156,
+        "coverage": 0.78,
+        "overall_harm": 0.045,
+        "within_action_harm": 0.057692307692307696,
+        "wins": 143,
+        "losses": 9,
+        "ties": 48
+      },
+      "cape_joint": {
+        "n": 200,
+        "em": 0.605,
+        "f1": 0.7321931098876332,
+        "actions": 156,
+        "coverage": 0.78,
+        "overall_harm": 0.045,
+        "within_action_harm": 0.057692307692307696,
+        "wins": 143,
+        "losses": 9,
+        "ties": 48
+      }
+    }
+  },
+  "model_thresholds": {
+    "2wikimultihopqa": {
+      "cta": {
+        "method": "cta_v5",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 10.0,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.5,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "2wikimultihopqa_candidate_rows": 718,
+          "2wikimultihopqa_gain_rows": 486,
+          "2wikimultihopqa_harm_rows": 85,
+          "2wikimultihopqa_questions_with_candidates": 586,
+          "musique_candidate_rows": 839,
+          "musique_gain_rows": 475,
+          "musique_harm_rows": 144,
+          "musique_questions_with_candidates": 589
+        }
+      },
+      "ebc": {
+        "method": "ebc_v4c",
+        "dataset": "2wikimultihopqa",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 10.0,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.4,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "2wikimultihopqa_candidate_rows": 530,
+          "2wikimultihopqa_gain_rows": 394,
+          "2wikimultihopqa_harm_rows": 49,
+          "2wikimultihopqa_questions_with_candidates": 451
+        }
+      }
+    },
+    "musique": {
+      "cta": {
+        "method": "cta_v5",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 10.0,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.5,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "2wikimultihopqa_candidate_rows": 718,
+          "2wikimultihopqa_gain_rows": 486,
+          "2wikimultihopqa_harm_rows": 85,
+          "2wikimultihopqa_questions_with_candidates": 586,
+          "musique_candidate_rows": 839,
+          "musique_gain_rows": 475,
+          "musique_harm_rows": 144,
+          "musique_questions_with_candidates": 589
+        }
+      },
+      "ebc": {
+        "method": "ebc_v4c",
+        "dataset": "musique",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 1.0,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.5,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "musique_candidate_rows": 627,
+          "musique_gain_rows": 415,
+          "musique_harm_rows": 98,
+          "musique_questions_with_candidates": 460
+        }
+      }
+    },
+    "hotpotqa": {
+      "cta": {
+        "method": "cta_v5",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 0.1,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.5,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "hotpotqa_candidate_rows": 644,
+          "hotpotqa_gain_rows": 522,
+          "hotpotqa_harm_rows": 59,
+          "hotpotqa_questions_with_candidates": 573
+        }
+      },
+      "ebc": {
+        "method": "ebc_v4c",
+        "dataset": "hotpotqa",
+        "trainer": {
+          "type": "sklearn.linear_model.LogisticRegression",
+          "C": 0.1,
+          "class_weight": "balanced",
+          "solver": "liblinear",
+          "max_iter": 2000,
+          "random_state": 20260905
+        },
+        "gain_threshold": 0.5,
+        "harm_threshold": 0.5,
+        "utility_threshold": 0.0,
+        "training_counts": {
+          "hotpotqa_candidate_rows": 584,
+          "hotpotqa_gain_rows": 482,
+          "hotpotqa_harm_rows": 48,
+          "hotpotqa_questions_with_candidates": 522
+        }
+      }
+    }
+  },
+  "model_fitting_scope": "SAG Mistral answers only, clean train and validation",
+  "cascade": "Same frozen SAG-trained CTA/EBC models; only current answer changes to CAPE Mistral."
+}

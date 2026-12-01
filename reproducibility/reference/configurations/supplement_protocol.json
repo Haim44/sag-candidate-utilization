@@ -1,0 +1,124 @@
+{
+  "status": "exploratory_revision_supplement",
+  "gpu_used": false,
+  "provider_model_api_calls": 0,
+  "training_seed": 20260905,
+  "training_configs": {
+    "rank_svm_13": {
+      "objective": "L2 linear margin ranking, fit squared hinge to within-question standardized feature differences, adding a reversed copy of each pair for the negative class. Disable intercept. Score via the 13-dimensional linear projection.",
+      "C_grid": {
+        "start_log10": -5,
+        "end_log10": 2,
+        "count": 20
+      },
+      "max_iterations": 5000,
+      "tolerance": 1e-07,
+      "preprocessing": "Fit StandardScaler on training candidate features only."
+    },
+    "ranknet_13": {
+      "mechanism": "One-hidden-layer ReLU scoring network trained using RankNet pairwise logistic loss on every within-query positive-negative document pair. Documents with no opposite-label document produce no pairs.",
+      "hidden_width": [
+        8,
+        16,
+        32,
+        48,
+        64
+      ],
+      "adamw_weight_decay": [
+        0,
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "learning_rate": 0.003,
+      "epochs": 20,
+      "question_batch_size": 32,
+      "preprocessing": "Standardize using training features only",
+      "attempts": 20
+    },
+    "random_forest_13": {
+      "objective": "Pointwise decision-tree bagging on supporting-document labels. Rank by predicted class-1 frequency averaged across the trees.",
+      "n_estimators": 100,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "max_depth": [
+        4,
+        6,
+        8,
+        12,
+        null
+      ],
+      "min_samples_leaf": [
+        2,
+        8,
+        20,
+        40
+      ],
+      "trials": 20
+    }
+  },
+  "validation_selector": [
+    "r5",
+    "c5",
+    "r10",
+    "first_grid_entry_on_tie"
+  ],
+  "frozen_bge": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "max_length": 512,
+    "candidate_features": 14
+  },
+  "test_family": {
+    "name": "stage3_supplement_supervised_bge_retrieval",
+    "contrasts": [
+      [
+        "rank_svm_13_bge",
+        "cape"
+      ],
+      [
+        "rank_svm_13_bge",
+        "lambdamart"
+      ],
+      [
+        "ranknet_13_bge",
+        "cape"
+      ],
+      [
+        "ranknet_13_bge",
+        "lambdamart"
+      ],
+      [
+        "random_forest_13_bge",
+        "cape"
+      ],
+      [
+        "random_forest_13_bge",
+        "lambdamart"
+      ]
+    ],
+    "metrics": [
+      "r1",
+      "r2",
+      "r5",
+      "r10",
+      "c5",
+      "c10"
+    ],
+    "holm_tests": 108
+  },
+  "hashes": {
+    "protocol.json": "4943fdbc2cf415d0b379058c327915968cf5b086aee9891e44c2dc62944772ef",
+    "protocol_round2.json": "00bce47de34d4df8f67f527498af9f6f21e7dada7ae572889717a740ce506bb3",
+    "stage3_bge_supervised_supplement.py": "1f42873a7cc170ffd92cde57c1ec98b6c791f93689b9e58b3f4b11c498f33970",
+    "CLOUD_INPUT_SHA256.json": "481219dd62c18e5ea8f6081536b204f992821609c686a9dfeac608f3cda7b3c2",
+    "CLOUD_RETURN_SHA256.json": "68342b000ef2ac3881e98dba420a30cbdfe2903ab6d009bbfebf65700d42b1b5"
+  },
+  "reader_scope": "exact-cache coverage audit only; no new generation or partial-set comparison",
+  "runtime": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.4",
+    "torch": "2.13.0+cpu",
+    "thread_limit": 4
+  }
+}

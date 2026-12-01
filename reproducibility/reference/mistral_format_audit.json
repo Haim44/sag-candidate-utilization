@@ -1,0 +1,95 @@
+{
+  "scope": "read_only_frozen_cache_audit",
+  "inference_performed": false,
+  "rescoring_performed": false,
+  "source_files": {
+    "open_reader_caches.jsonl": {
+      "size_bytes": 35037818,
+      "sha256": "38e22d5d8f3b5f6054b9750469c494594a014a2405ee3d7179eb127c89fe30a4"
+    },
+    "open_reader_meta_and_check.json": {
+      "size_bytes": 2870,
+      "sha256": "2bae23579b2a35d3e74430483bff7b0529dcaee187944be3a8b7c920ecfd56f0"
+    }
+  },
+  "max_tokens": 128,
+  "autodl_actual_billing": "see_author_autodl_bill",
+  "distinct_generations": {
+    "total": 5744,
+    "finish_reasons": {
+      "stop": 5230,
+      "length": 514
+    },
+    "by_dataset": {
+      "2wikimultihopqa": {
+        "total": 1969,
+        "finish_reasons": {
+          "stop": 1877,
+          "length": 92
+        }
+      },
+      "musique": {
+        "total": 2009,
+        "finish_reasons": {
+          "stop": 1652,
+          "length": 357
+        }
+      },
+      "hotpotqa": {
+        "total": 1766,
+        "finish_reasons": {
+          "stop": 1701,
+          "length": 65
+        }
+      }
+    }
+  },
+  "sag_test": {
+    "frozen_delimiter_regex": "(?i)answer:",
+    "literal_delimiter": "Answer: ",
+    "total": {
+      "total": 600,
+      "missing_frozen_marker": 476,
+      "missing_literal_Answer_colon_space": 477,
+      "missing_frozen_marker_and_length": 42,
+      "missing_literal_Answer_colon_space_and_length": 43,
+      "finish_reason_length": 54
+    },
+    "by_dataset": {
+      "2wikimultihopqa": {
+        "total": 200,
+        "missing_frozen_marker": 146,
+        "missing_literal_Answer_colon_space": 146,
+        "missing_frozen_marker_and_length": 10,
+        "missing_literal_Answer_colon_space_and_length": 10,
+        "finish_reason_length": 13
+      },
+      "musique": {
+        "total": 200,
+        "missing_frozen_marker": 169,
+        "missing_literal_Answer_colon_space": 169,
+        "missing_frozen_marker_and_length": 26,
+        "missing_literal_Answer_colon_space_and_length": 26,
+        "finish_reason_length": 32
+      },
+      "hotpotqa": {
+        "total": 200,
+        "missing_frozen_marker": 161,
+        "missing_literal_Answer_colon_space": 162,
+        "missing_frozen_marker_and_length": 6,
+        "missing_literal_Answer_colon_space_and_length": 7,
+        "finish_reason_length": 9
+      }
+    },
+    "format_variants": [
+      {
+        "dataset": "hotpotqa",
+        "question_id": "5a8adbf55542992d82986fab",
+        "finish_reason": "length",
+        "exact_uppercase": true,
+        "followed_by_ascii_space": false
+      }
+    ]
+  },
+  "note": "The frozen parser matches Answer: case-insensitively, with no requirement for a following space. Literal case-sensitive counting is reported separately."
+}

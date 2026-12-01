@@ -108,12 +108,13 @@ For PowerShell, set variables with `$env:NAME = 'value'` and run the Reader comm
 | `cape_sag/` | Pipeline orchestration, document mapping, CAPE, Reader, and answer-adoption integration. |
 | `answer_method/` | CTA, EBC, gain/harm estimation, and Joint arbitration. |
 | `data/` and `configs/` | Benchmark questions, base corpora, exact question splits, and method parameters. |
+| [`reproducibility/`](reproducibility/) | Reviewer-facing frozen evidence, prompts, settings, per-question metrics, and table replay. |
 | `work/` | Local runtime, index exports, trajectories, generated answers, and evaluation outputs. |
 
 ## Benchmark and evidence
 
 The workflow starts from the 2WikiMultiHopQA, MuSiQue, and HotpotQA benchmark inputs. It builds its own extracted records, answer caches, and evaluation files locally. Fresh results depend on the configured model services and rebuilt index. For example, the public MuSiQue corpus contains 11,656 records and the historical index contains 11,658. HotpotQA also used historical local repairs. See [method and data provenance](PROVENANCE.md).
 
-The quick start regenerates the system's SAG, CAPE, Reader, and answer-adoption outputs. The paper's CUG state-stratification tables and figures use a separate diagnostic workflow. For reproducibility evidence tied to the frozen historical runs, use the [Stage 4 evidence release](https://github.com/Haim44/access-2026-50095-reproduction/releases/tag/access50095-stage4-20261201-v2), which includes the validated table scope, comparison records, and replay scripts.
+The quick start regenerates the system's SAG, CAPE, Reader, and answer-adoption outputs. For exact replay of the specified original tables and revision results, use the [reproducibility supplement](reproducibility/) at the [fixed Release](https://github.com/Haim44/sag-candidate-utilization/releases/tag/access50095-reproducibility-v1). The replay verifies and downloads its two candidate-pool attachments automatically, then writes a clean-checkout verification report. The paper's CUG state-stratification tables and figures use a separate diagnostic workflow.
 
 This project uses the retrieval architecture from [SAG](https://github.com/Zleap-AI/SAG) and the research runtime from [SAG Benchmark](https://github.com/Zleap-AI/SAG-Benchmark). The pinned source revision and adaptations are documented in [PROVENANCE.md](PROVENANCE.md).

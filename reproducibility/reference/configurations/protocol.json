@@ -1,0 +1,99 @@
+{
+  "manuscript": "Access-2026-50095",
+  "objective": "Author-approved exploratory supplement. Stage 2 test numbers were already known when these arms were proposed. This protocol fixes the supplemental configurations and all reporting before their test evaluation.",
+  "comparison": "Use the same clean split, frozen SAG candidate pool, 13 CAPE features, binary supporting-document labels, and top-10 output budget as Stage 2 Exp A. Preserve every old arm and report every added arm. No Reader calls or answer-F1 inference.",
+  "effective_train_questions": {
+    "2wikimultihopqa": 600,
+    "musique": 598,
+    "hotpotqa": 599
+  },
+  "validation_per_dataset": 200,
+  "test_per_dataset": 200,
+  "arms": {
+    "lightgbm_binary_13": {
+      "mechanism": "Pointwise binary cross-entropy, testing the objective change within the same LightGBM tree family.",
+      "num_leaves": [
+        7,
+        15,
+        31,
+        47,
+        63
+      ],
+      "min_child_samples": [
+        10,
+        20,
+        40,
+        80
+      ],
+      "n_estimators": 100,
+      "learning_rate": 0.08,
+      "l2": 1,
+      "weighting": "Unweighted per document",
+      "attempts": 20
+    },
+    "xendcg_13": {
+      "mechanism": "LightGBM rank_xendcg objective for query-group ranking",
+      "num_leaves": [
+        7,
+        15,
+        31,
+        47,
+        63
+      ],
+      "min_child_samples": [
+        10,
+        20,
+        40,
+        80
+      ],
+      "n_estimators": 100,
+      "learning_rate": 0.08,
+      "l2": 1,
+      "attempts": 20
+    },
+    "ranknet_13": {
+      "mechanism": "One-hidden-layer ReLU scoring network trained using RankNet pairwise logistic loss on every within-query positive-negative document pair. Documents with no opposite-label document produce no pairs.",
+      "hidden_width": [
+        8,
+        16,
+        32,
+        48,
+        64
+      ],
+      "adamw_weight_decay": [
+        0,
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "learning_rate": 0.003,
+      "epochs": 20,
+      "question_batch_size": 32,
+      "preprocessing": "Standardize using training features only",
+      "attempts": 20
+    }
+  },
+  "training_seed": 20260905,
+  "validation_selection": [
+    "Maximum mean Recall@5",
+    "Maximum mean Complete@5",
+    "Maximum mean Recall@10",
+    "Earlier config in the documented grid"
+  ],
+  "scoring_tie_break": "ascending exact document ID",
+  "reported_retrieval_metrics": [
+    "R@1",
+    "R@2",
+    "R@5",
+    "R@10",
+    "Complete@5",
+    "Complete@10"
+  ],
+  "inference": {
+    "reference": "Frozen Stage 2 Exp A CAPE",
+    "primary": "R@5",
+    "family": "3 added rankers x 3 datasets, nine comparisons with Holm adjustment",
+    "ci": "10,000 paired question-cluster bootstrap resamples, two-sided cluster sign-flip p",
+    "secondary": "Descriptive point estimates and paired deltas"
+  }
+}

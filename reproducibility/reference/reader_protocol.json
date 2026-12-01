@@ -1,0 +1,11 @@
+{
+  "system": "You are an advanced reading comprehension assistant. Read the provided Wikipedia passages and answer the question at the end. Think briefly, then output your final answer on a new line prefixed with \"Answer: \".",
+  "protocol": "sag-paper-e2e-qa-v1",
+  "tokenizer_sha256": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49",
+  "max_model_len": 8192,
+  "max_tokens": 128,
+  "temperature": 0,
+  "top_p": 1,
+  "seed": 20260905,
+  "system_message_placement": "prefix in Mistral user turn"
+}
