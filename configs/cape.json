@@ -1,0 +1,17 @@
+{
+  "2wikimultihopqa": {
+    "protect_top_n": 0,
+    "minimum_promotion_probability": 0.0,
+    "minimum_promotion_margin": 0.1
+  },
+  "musique": {
+    "protect_top_n": 0,
+    "minimum_promotion_probability": 0.5,
+    "minimum_promotion_margin": -1.0
+  },
+  "hotpotqa": {
+    "protect_top_n": 0,
+    "minimum_promotion_probability": 0.25,
+    "minimum_promotion_margin": -1.0
+  }
+}

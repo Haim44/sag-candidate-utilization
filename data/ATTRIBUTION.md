@@ -1,0 +1,9 @@
+# Dataset Attribution and Changes
+
+The raw files are the 1,000-question SAG benchmark subsets and the public reference corpora. After decompression they are byte-for-byte copies from the pinned [SAG Benchmark revision](https://github.com/Zleap-AI/SAG-Benchmark/tree/8bd4e7ea9833034ba9c7f3a6815a9ba715d743f6). The upstream software license accompanies the retained software. The data retain their originating attribution and terms.
+
+- **2WikiMultiHopQA** was created by Xanh Ho, Anh-Khoa Duong Nguyen, Saku Sugawara, and Akiko Aizawa. See the [official release](https://github.com/Alab-NII/2wikimultihop), its [repository license](https://github.com/Alab-NII/2wikimultihop/blob/main/LICENSE), and the [dataset paper](https://aclanthology.org/2020.coling-main.580/).
+- **MuSiQue** was created by Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, and Ashish Sabharwal. The [official release](https://github.com/StonyBrookNLP/musique) is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The retained subset and corpus selection come from the pinned SAG revision. The derived experiment records apply the disclosed clean split.
+- **HotpotQA** was created by Zhilin Yang, Peng Qi, Saizheng Zhang, Yoshua Bengio, William Cohen, Ruslan Salakhutdinov, and Christopher D. Manning. The [official release](https://hotpotqa.github.io/) and its processed Wikipedia corpus are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The retained subset and corpus selection come from the pinned SAG revision. The experiment records apply the documented empty-body handling and clean split.
+
+The data are subsets with preprocessing by SAG. Source Wikipedia passages retain their applicable attribution terms. [The input manifest](input_manifest.json) identifies the exact raw corpus bytes. [Method provenance](../PROVENANCE.md) documents the relation between these inputs and the historical indexes.

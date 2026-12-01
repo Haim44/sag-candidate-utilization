@@ -1,0 +1,43 @@
+{
+  "upstream": "https://github.com/Zleap-AI/SAG-Benchmark.git",
+  "commit": "8bd4e7ea9833034ba9c7f3a6815a9ba715d743f6",
+  "raw_data": {
+    "2wikimultihopqa.json": {
+      "size_bytes": 6632195,
+      "sha256": "7a2f0cb66570047f1c79e37aedb8a6258eac369b82a767242d9ebcd9f111708b",
+      "records": 1000
+    },
+    "2wikimultihopqa_corpus.json": {
+      "size_bytes": 3108420,
+      "sha256": "5ff0bd1c6d3b0fd745213f472abf0bbed9653e229765bdd6038b62f4ddcb83c5",
+      "records": 6119
+    },
+    "musique.json": {
+      "size_bytes": 12543629,
+      "sha256": "98ed4e21d3076532f6388d42320fb809599c63a0d8dffca8ece5e41922be6b46",
+      "records": 1000
+    },
+    "musique_corpus.json": {
+      "size_bytes": 6239261,
+      "sha256": "73157a03ce3f0b1a5673dd5dc12bb970c24976dbffc688af9eecdd758c97ffcb",
+      "records": 11656
+    },
+    "hotpotqa.json": {
+      "size_bytes": 8295398,
+      "sha256": "b8dff05aee9ba15e954d36992a0720cb1e9bf6ccbac05a8518fa4e176203e3bf",
+      "records": 1000
+    },
+    "hotpotqa_corpus.json": {
+      "size_bytes": 6463165,
+      "sha256": "ef290a225119cbd6df1be63ca9efb21c3eb86388bd26d85f82e97559ff4ae699",
+      "records": 9811
+    }
+  },
+  "split_seeds": {
+    "2wikimultihopqa": "sag2-cta-ebc-v5-full2000-split-v1-20260905",
+    "musique": "sag2-cta-ebc-v5-full2000-split-v1-20260905",
+    "hotpotqa": "hotpotqa-cape-cta-ebc-grouped-v1-20260907"
+  },
+  "historical_index_note": "MuSiQue public raw corpus has 11656 rows; the frozen historical index had 11658 rows.",
+  "historical_hotpotqa_note": "The historical HotpotQA index included local extraction repairs. The exact historical full-worktree commit is not established."
+}
