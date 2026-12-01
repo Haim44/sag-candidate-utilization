@@ -8,23 +8,9 @@ A multi-hop retrieval-augmented generation research system based on [SAG](https:
 
 The system builds on SAG's event–entity index and multi-trajectory retrieval. It uses a fixed candidate pool and reading budget to study how evidence reaches the Reader and how existing answer candidates are selected for the final response.
 
-```mermaid
-flowchart LR
-    Corpus[Benchmark corpus] --> SAG[SAG indexing and retrieval]
-    Question[Question] --> SAG
-    SAG --> Pool[Candidate pool and trajectory ranks]
-    Pool --> CAPE[CAPE evidence reranking]
-    CAPE --> Reader[Top-5 Reader]
-    SAG --> Views[Trajectory answers and evidence]
-    Views --> CTA[CTA cross-trajectory aggregation]
-    Views --> EBC[EBC evidence-based recovery]
-    Reader --> CTA
-    Reader --> EBC
-    Reader --> Joint[Joint risk-aware adoption]
-    CTA --> Joint
-    EBC --> Joint
-    Joint --> Answer[Final answer]
-```
+![Four-state Candidate Utilization Gap framework, from SAG candidate formation through CAPE evidence allocation, Reader answer generation, and CTA, EBC, and Joint answer adoption](assets/paper-fig1-framework.png)
+
+*Figure 1 from the manuscript. Candidate Utilization Gap (CUG) and the two-stage candidate-utilization framework.*
 
 | Component | Role in the system |
 | --- | --- |
