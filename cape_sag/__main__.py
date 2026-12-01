@@ -1,4 +1,4 @@
-"""Run the code-first SAG and CAPE reproduction stages."""
+"""Reproduce the SAG candidate-utilization pipeline from benchmark inputs."""
 
 import argparse
 import os

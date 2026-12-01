@@ -1,1 +1,1 @@
-"""CAPE reproduction from public SAG benchmark inputs."""
+"""SAG candidate-utilization pipeline for multi-hop question answering."""
