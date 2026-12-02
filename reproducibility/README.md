@@ -15,6 +15,32 @@ python reproducibility/replay.py
 
 The command checks that the checkout matches the fixed tag, verifies the raw inputs and frozen files, downloads and verifies the candidate-pool attachments, and writes `reproducibility/clean_replay_verification.json`. A successful execution reports `PASS`. It checks all 246 displayed cells in original Tables III, V, VIII, IX, and XI against the original precision and formatting, 7 revision families with 546 tests, 738 revision aggregate values, and the registered risk, calibration, fallback, and Dense-only appendix outputs. Original Table S1 retains its 13-family, 87-test registry. The report verifies that registry as archived.
 
+## Mapping replay output to the submission
+
+Run the replay from the fixed Tag. The output uses the original table identifiers in `original_display_cells` and the stable machine keys in `revision_families`.
+
+| Original table | Revised submission table | Verified display cells |
+| --- | --- | ---: |
+| III | III | 72 |
+| V | VI | 18 |
+| VIII | IX | 30 |
+| IX | X | 96 |
+| XI | XIII | 30 |
+
+The family keys below also appear under `holm_families_registry.revision` in the [frozen metrics JSON](reference/master_ssot_metrics.json).
+
+| Revised Table S1 Part B | JSON key | Tests |
+| --- | --- | ---: |
+| 13-feature CPU reranking (6 arms) | `cpu_retrieval_six_arms` | 162 |
+| Supervised GPU & fusion reranking (6 arms) | `gpu_retrieval_six_arms` | 162 |
+| Mistral-7B single-step Reader (6 arms) | `mistral_reader` | 54 |
+| Mistral-7B answer-layer adoption | `mistral_answer_layer` | 30 |
+| Mistral-7B two-stage cascade | `mistral_cascade` | 18 |
+| Non-SAG local three-path retrieval | `exp_d_second_backbone` | 12 |
+| Supplementary 14-feature CPU retrieval | `stage3_supplement_supervised_bge_retrieval` | 108 |
+
+The fixed replay verifies the historical 13-family, 87-test registry. The original 12-test answer-layer risk-gate ablation in revised Table XII is outside the fixed Tag's replay and evidence inventory.
+
 ## Release attachments
 
 Download from the [fixed GitHub Release](https://github.com/Haim44/sag-candidate-utilization/releases/tag/access50095-reproducibility-v1). The uncompressed candidate lists exceed 50 MB, so the Release carries their ZIPs. The main repository carries the other frozen inputs, including losslessly segmented files. [The manifest](release_assets.json) contains the attachment and extracted-member checksums.
@@ -45,3 +71,5 @@ An explicit local asset replay reports `PASS_LOCAL`. Use the default online comm
 | Models, settings, metrics, and tests | [Configurations](reference/configurations/), [question-level metrics](reference/per_question/), [tables](reference/master_tables_csv/), the [metrics and Holm registry](reference/master_ssot_metrics.json), and the replay scripts. These cover the six Stage 2 retrieval arms, nine Stage 3 retrieval arms, six original Mistral comparison arms, and the answer-layer evaluation. |
 
 Dataset attribution is provided in [the source data notice](../data/ATTRIBUTION.md). The historical index differences and unavailable provider transport details limit exact regeneration from a fresh extraction. This replay uses the frozen records and keeps the research-scale extraction, inference, and training tasks separate.
+
+The release includes frozen outputs and configuration. Hosted model weights and raw external index binaries are excluded. For HotpotQA, the exact historical working-tree commit is unavailable. The archived [execution scripts](rebuild_overlay/scripts/) and candidate snapshots document the historical run.

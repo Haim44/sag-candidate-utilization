@@ -103,4 +103,6 @@ The workflow starts from the 2WikiMultiHopQA, MuSiQue, and HotpotQA benchmark in
 
 The quick start regenerates the system's SAG, CAPE, Reader, and answer-adoption outputs. For exact replay of the specified original tables and revision results, use the [reproducibility supplement](reproducibility/) at the [fixed Release](https://github.com/Haim44/sag-candidate-utilization/releases/tag/access50095-reproducibility-v1). The replay verifies and downloads its two candidate-pool attachments automatically, then writes a clean-checkout verification report. The paper's CUG state-stratification tables and figures use a separate diagnostic workflow.
 
+The [table and Holm-family mappings](reproducibility/README.md#mapping-replay-output-to-the-submission) connect the fixed replay output to the revised submission.
+
 This project uses the retrieval architecture from [SAG](https://github.com/Zleap-AI/SAG) and the research runtime from [SAG Benchmark](https://github.com/Zleap-AI/SAG-Benchmark). The pinned source revision and adaptations are documented in [PROVENANCE.md](PROVENANCE.md).
